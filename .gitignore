@@ -1,0 +1,9 @@
+# Project specific
+output/
+
+# Python
+**/__pycache__/
+*.py[cod]
+
+# macOS System Files
+.DS_Store
